@@ -1,0 +1,18 @@
+Metric,CG,KS,TK
+Topup |volume| gated,"3,325.02","3,342.10","1,833.23"
+Topup |volume| ungated,"3,484.00","3,484.00","1,917.46"
+Volume forgone,158.98,141.90,84.23
+Volume forgone (%),4.56%,4.07%,4.39%
+KABU P&L gated,"25,733,749","35,591,994","50,529,732"
+KABU P&L ungated,"26,466,279","35,591,994","51,478,127"
+P&L forgone,"732,530",0,"948,394"
+Calmar gated,36.955,27.839,15.725
+Calmar ungated,35.972,27.839,14.959
+Delta-Calmar,0.984,0.000,0.766
+Max drawdown gated,-1.753%,-3.220%,-8.098%
+Max drawdown ungated,-1.852%,-3.220%,-8.673%
+Targeting corr (rho),+0.097,+0.082,-0.140
+Delta-Calmar 95% CI,"[-2.479, 9.317]","[0.000, 0.000]","[-1.603, 2.009]"
+Wilcoxon p (daily P&L),0.0047,0.8159,0.0165
+Verdict,MIXED,MIXED,MIXED
+Caveat,—,P&L gate-invariant under this region's adj_column,—

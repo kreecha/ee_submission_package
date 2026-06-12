@@ -1,0 +1,37 @@
+Submission package built 2026-06-12 13:25
+Files copied: 34
+
+latex/elsarticle-template-harv.tex
+latex/abstract.tex
+latex/highlights.tex
+latex/introduction_short.tex
+latex/background.tex
+latex/literature_review_short.tex
+latex/methodology_main.tex
+latex/methodology_shared.tex
+latex/methodology_baselines.tex
+latex/methodology_kabu_short.tex
+latex/methodology_prism_short.tex
+latex/results_short.tex
+latex/discussion_conclusion_short.tex
+latex/appendix.tex
+latex/cross_market_arbitrage.png
+latex/kabu_model_diagram.png
+latex/ems_model_diagram.png
+latex/prism_model_diagram.png
+latex/cumulative_pnl.png
+latex/risk_return.png
+latex/references.bib
+latex/elsarticle.cls
+latex/elsarticle-harv.bst
+latex/elsarticle-template-harv.bbl
+data/Tokyo_data.xlsx
+data/Kansai_data.xlsx
+data/Chugoku_data.xlsx
+data/demand_and_bidding_volume_TK.xlsx
+data/demand_and_bidding_volume_KS.xlsx
+data/demand_and_bidding_volume_CG.xlsx
+data/strategy_performance_30_05_2026.csv
+data/calmar_result_table_30_05_2025.csv
+data/kabu_gate_table_30_05_2026.csv
+code/reproduce_results.py
